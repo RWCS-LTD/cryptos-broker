@@ -31,12 +31,12 @@ one table:
 | | |
 |---|---|
 | Strategies listed | **32** |
-| Proven | **7** |
+| Proven | **6** |
 | **Retired / removed** | **35** |
-| **Underperforming, still listed** | **12** |
-| Forward paper trades recorded | **4,045** |
-| Evaluated strategies that are net positive | **17 of 31** |
-| **Average net result across all evaluated** | **+3.9%** |
+| **Underperforming, still listed** | **14** |
+| Forward paper trades recorded | **4,061** |
+| Evaluated strategies that are net positive | **15 of 31** |
+| **Average net result across all evaluated** | **+1.9%** |
 <!-- /LIVE:record -->
 
 That average is negative, it is at the top of this README, and it is
@@ -59,13 +59,13 @@ table, with the same denominator.
 <!-- LIVE:calibration -->
 | Model confidence | 4-day directional hit rate | Sample |
 |---|---|---|
-| 0.0–0.2 | 48.1% | 1,999 |
-| 0.2–0.4 | 50.7% | 3,801 |
-| 0.4–0.6 | 49.7% | 8,911 |
-| 0.6–0.8 | 51.2% | 25,185 |
-| **0.8–1.0** | **52.8%** | 5,553 |
+| 0.0–0.2 | 48.3% | 2,005 |
+| 0.2–0.4 | 50.7% | 3,808 |
+| 0.4–0.6 | 49.8% | 8,951 |
+| 0.6–0.8 | 51.1% | 25,194 |
+| **0.8–1.0** | **52.9%** | 5,558 |
 
-*45,449 scored forecasts over 180 days. Headline hit rate: 50.9%.*
+*45,516 scored forecasts over 180 days. Headline hit rate: 50.9%.*
 <!-- /LIVE:calibration -->
 
 The headline hit rate is barely better than a coin flip, and we publish that instead of
@@ -96,7 +96,7 @@ Real data to anonymous callers. No sign-up, no key, no email. Every endpoint her
 verified to return `200` to a fresh anonymous request from the open internet.
 
 <!-- LIVE:market -->
-**356 live markets** · **$9.7B** open interest · **12,873** quality-scored traders tracked of 25,606
+**356 live markets** · **$9.5B** open interest · **12,894** quality-scored traders tracked of 25,656
 <!-- /LIVE:market -->
 
 | What | Where |
@@ -244,7 +244,7 @@ job fails and writes nothing, rather than publishing zeros — see rule 2 above.
 Client code is MIT licensed ([`LICENSE`](LICENSE)). Documentation and copy are CC BY 4.0
 ([`LICENSE-docs`](LICENSE-docs)).
 
-*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-07<!-- /LIVE:stamp --> (UTC).*
+*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-08<!-- /LIVE:stamp --> (UTC).*
 
 ---
 
