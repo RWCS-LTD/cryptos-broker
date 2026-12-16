@@ -34,7 +34,7 @@ one table:
 | Proven | **6** |
 | **Retired / removed** | **35** |
 | **Underperforming, still listed** | **12** |
-| Forward paper trades recorded | **4,198** |
+| Forward paper trades recorded | **4,206** |
 | Evaluated strategies that are net positive | **17 of 31** |
 | **Average net result across all evaluated** | **+3.9%** |
 <!-- /LIVE:record -->
@@ -59,13 +59,13 @@ table, with the same denominator.
 <!-- LIVE:calibration -->
 | Model confidence | 4-day directional hit rate | Sample |
 |---|---|---|
-| 0.0–0.2 | 48.1% | 2,042 |
-| 0.2–0.4 | 50.4% | 3,845 |
-| 0.4–0.6 | 49.8% | 9,115 |
-| 0.6–0.8 | 51.1% | 25,385 |
-| **0.8–1.0** | **53.1%** | 5,622 |
+| 0.0–0.2 | 48.1% | 2,043 |
+| 0.2–0.4 | 50.2% | 3,856 |
+| 0.4–0.6 | 49.9% | 9,134 |
+| 0.6–0.8 | 51.0% | 25,421 |
+| **0.8–1.0** | **53.2%** | 5,625 |
 
-*46,009 scored forecasts over 180 days. Headline hit rate: 50.9%.*
+*46,079 scored forecasts over 180 days. Headline hit rate: 50.9%.*
 <!-- /LIVE:calibration -->
 
 The headline hit rate is barely better than a coin flip, and we publish that instead of
@@ -96,7 +96,7 @@ Real data to anonymous callers. No sign-up, no key, no email. Every endpoint her
 verified to return `200` to a fresh anonymous request from the open internet.
 
 <!-- LIVE:market -->
-**361 live markets** · **$9.5B** open interest · **13,080** quality-scored traders tracked of 26,056
+**360 live markets** · **$9.5B** open interest · **13,118** quality-scored traders tracked of 26,056
 <!-- /LIVE:market -->
 
 | What | Where |
