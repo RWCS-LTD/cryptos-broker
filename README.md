@@ -34,9 +34,9 @@ one table:
 | Proven | **6** |
 | **Retired / removed** | **35** |
 | **Underperforming, still listed** | **13** |
-| Forward paper trades recorded | **4,296** |
+| Forward paper trades recorded | **4,319** |
 | Evaluated strategies that are net positive | **15 of 31** |
-| **Average net result across all evaluated** | **+0.6%** |
+| **Average net result across all evaluated** | **-0.1%** |
 <!-- /LIVE:record -->
 
 That average is negative, it is at the top of this README, and it is
@@ -59,13 +59,13 @@ table, with the same denominator.
 <!-- LIVE:calibration -->
 | Model confidence | 4-day directional hit rate | Sample |
 |---|---|---|
-| 0.0–0.2 | 48.2% | 2,079 |
-| 0.2–0.4 | 49.9% | 3,880 |
-| 0.4–0.6 | 49.5% | 9,175 |
-| 0.6–0.8 | 50.6% | 25,700 |
-| **0.8–1.0** | **52.7%** | 5,671 |
+| 0.0–0.2 | 48.6% | 2,080 |
+| 0.2–0.4 | 50.0% | 3,874 |
+| 0.4–0.6 | 49.6% | 9,200 |
+| 0.6–0.8 | 50.5% | 25,753 |
+| **0.8–1.0** | **52.8%** | 5,668 |
 
-*46,505 scored forecasts over 180 days. Headline hit rate: 50.5%.*
+*46,575 scored forecasts over 180 days. Headline hit rate: 50.5%.*
 <!-- /LIVE:calibration -->
 
 The headline hit rate is barely better than a coin flip, and we publish that instead of
@@ -96,7 +96,7 @@ Real data to anonymous callers. No sign-up, no key, no email. Every endpoint her
 verified to return `200` to a fresh anonymous request from the open internet.
 
 <!-- LIVE:market -->
-**362 live markets** · **$10.4B** open interest · **13,258** quality-scored traders tracked of 26,309
+**362 live markets** · **$10.4B** open interest · **13,306** quality-scored traders tracked of 26,390
 <!-- /LIVE:market -->
 
 | What | Where |
@@ -244,7 +244,7 @@ job fails and writes nothing, rather than publishing zeros — see rule 2 above.
 Client code is MIT licensed ([`LICENSE`](LICENSE)). Documentation and copy are CC BY 4.0
 ([`LICENSE-docs`](LICENSE-docs)).
 
-*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-22<!-- /LIVE:stamp --> (UTC).*
+*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-23<!-- /LIVE:stamp --> (UTC).*
 
 ---
 
