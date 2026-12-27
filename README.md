@@ -33,10 +33,10 @@ one table:
 | Strategies listed | **32** |
 | Proven | **6** |
 | **Retired / removed** | **35** |
-| **Underperforming, still listed** | **12** |
-| Forward paper trades recorded | **4,355** |
-| Evaluated strategies that are net positive | **16 of 31** |
-| **Average net result across all evaluated** | **+0.9%** |
+| **Underperforming, still listed** | **13** |
+| Forward paper trades recorded | **4,365** |
+| Evaluated strategies that are net positive | **15 of 31** |
+| **Average net result across all evaluated** | **+0.7%** |
 <!-- /LIVE:record -->
 
 That average is negative, it is at the top of this README, and it is
@@ -59,13 +59,13 @@ table, with the same denominator.
 <!-- LIVE:calibration -->
 | Model confidence | 4-day directional hit rate | Sample |
 |---|---|---|
-| 0.0–0.2 | 48.5% | 2,090 |
-| 0.2–0.4 | 49.9% | 3,871 |
-| 0.4–0.6 | 49.6% | 9,218 |
-| 0.6–0.8 | 50.5% | 25,837 |
-| **0.8–1.0** | **53.1%** | 5,766 |
+| 0.0–0.2 | 48.5% | 2,096 |
+| 0.2–0.4 | 49.9% | 3,872 |
+| 0.4–0.6 | 49.6% | 9,219 |
+| 0.6–0.8 | 50.4% | 25,876 |
+| **0.8–1.0** | **53.1%** | 5,792 |
 
-*46,782 scored forecasts over 180 days. Headline hit rate: 50.5%.*
+*46,855 scored forecasts over 180 days. Headline hit rate: 50.5%.*
 <!-- /LIVE:calibration -->
 
 The headline hit rate is barely better than a coin flip, and we publish that instead of
@@ -96,7 +96,7 @@ Real data to anonymous callers. No sign-up, no key, no email. Every endpoint her
 verified to return `200` to a fresh anonymous request from the open internet.
 
 <!-- LIVE:market -->
-**372 live markets** · **$11.1B** open interest · **13,392** quality-scored traders tracked of 26,568
+**374 live markets** · **$11.2B** open interest · **13,404** quality-scored traders tracked of 26,588
 <!-- /LIVE:market -->
 
 | What | Where |
@@ -244,7 +244,7 @@ job fails and writes nothing, rather than publishing zeros — see rule 2 above.
 Client code is MIT licensed ([`LICENSE`](LICENSE)). Documentation and copy are CC BY 4.0
 ([`LICENSE-docs`](LICENSE-docs)).
 
-*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-26<!-- /LIVE:stamp --> (UTC).*
+*Live figures last refreshed: <!-- LIVE:stamp -->2026-12-27<!-- /LIVE:stamp --> (UTC).*
 
 ---
 
